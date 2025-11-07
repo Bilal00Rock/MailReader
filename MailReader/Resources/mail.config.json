@@ -1,0 +1,22 @@
+{
+  "Provider": "Imap",
+  "Imap": {
+    "Host": "imap.Example.com",
+    "Port": 993,
+    "Username": "your@email.com",
+    "Password": "your-Password"
+  },
+  "Pop3": {
+    "Host": "pop.Example.com",
+    "Port": 995,
+    "Username": "your@email.com",
+    "Password": "your-Password"
+  },
+  "OutlookGraph": {
+    "ClientId": "ClientId-key",
+    "TenantId": "TenantId-key",
+    "ClientSecret": "ClientSecret-key"
+  },
+  "FetchLimit": 20,
+  "RefreshInterval": 2
+}

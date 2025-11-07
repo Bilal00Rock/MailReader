@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MailReader", "MailReader\MailReader.csproj", "{61E666F1-5EAF-426D-A179-7755A7CB11CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61E666F1-5EAF-426D-A179-7755A7CB11CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61E666F1-5EAF-426D-A179-7755A7CB11CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61E666F1-5EAF-426D-A179-7755A7CB11CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61E666F1-5EAF-426D-A179-7755A7CB11CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B14AF383-B67C-41FE-95AF-0EADB30EC970}
+	EndGlobalSection
+EndGlobal
